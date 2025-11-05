@@ -1,0 +1,62 @@
+# === Python general ===
+__pycache__/
+*.py[cod]
+*$py.class
+
+# === Entornos virtuales ===
+venv/
+.env/
+env/
+.venv/
+ENV/
+Pipfile.lock
+
+# === Configuración del intérprete ===
+.python-version
+
+# === Archivos temporales del sistema ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === Archivos de logs y dumps ===
+*.log
+*.out
+*.err
+
+# === Archivos de test y cobertura ===
+.coverage
+.tox/
+.nox/
+pytest_cache/
+htmlcov/
+.cache/
+
+# === Archivos de IDE ===
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# === Distribución y empaquetado ===
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# === Jupyter notebooks ===
+.ipynb_checkpoints/
+
+# === Archivos de configuración personales ===
+*.env.local
+*.secret
+*.bak
+*.tmp
+
+# === Archivos del sistema operativo ===
+*.swp
+*.swo
+
+# === Archivos de documentación generada ===
+docs/_build/
+site/
